@@ -79,6 +79,16 @@ function App() {
         return "";
     }
 
+    function cleanData() {
+      setName("");
+      setScore1("");
+      setScore2("");
+      setScore3("");
+      setScore4("");
+      setGrade(null);
+      setSituation("");
+    }
+
     return (
         <main>
           <h1>Calculo de média</h1>
@@ -127,6 +137,7 @@ function App() {
                         A média do aluno {name} foi: {grade.toFixed(1)}
                     </h2>
                     <h3 className={getSituationClass()}>Situação: {situation}</h3>
+                    <button onClick={cleanData} className="clean-button">Limpar</button>
                 </section>
             )}
         </main>
